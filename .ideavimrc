@@ -1,0 +1,18 @@
+" === Básico ===
+set number
+set relativenumber
+set clipboard=unnamedplus
+set incsearch
+set hlsearch
+
+" === Navegación rápida ===
+inoremap jk <Esc>
+
+" === Atajos útiles ===
+nnoremap <leader>w :w<CR>
+nnoremap <leader>q :q<CR>
+
+" Portapapeles explícito
+nnoremap <leader>y "+y
+vnoremap <leader>y "+y
+nnoremap <leader>p "+p
